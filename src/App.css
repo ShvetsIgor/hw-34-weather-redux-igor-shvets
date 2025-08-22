@@ -1,0 +1,73 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-block {
+  background: rgba(155, 152, 203, 0.95);
+  padding: 30px 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 320px;
+}
+
+.form-block input[type="text"] {
+  padding: 12px 15px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+  transition: all 0.2s;
+}
+
+.form-block input[type="text"]:focus {
+  border-color: #5563DE;
+  box-shadow: 0 0 5px rgba(85, 99, 222, 0.5);
+}
+
+.form-block button {
+  padding: 12px;
+  font-size: 1rem;
+  background: #5563DE;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.form-block button:hover {
+  background: #4350b5;
+  transform: translateY(-2px);
+}
+
+.form-block button:active {
+  transform: translateY(0);
+  opacity: 0.8;
+}
+
+.weather-result {
+  margin-top: 20px;
+  text-align: center;
+  color: #333;
+}
+
+.weather-result p {
+  margin: 5px 0;
+  font-size: 1.1rem;
+}
